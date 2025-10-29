@@ -1,0 +1,10 @@
+pics/
+last*
+__pycache__
+*.pem
+*.db
+results/
+old/
+new/
+env1/
+files/
